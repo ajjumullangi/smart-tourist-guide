@@ -1,0 +1,66 @@
+TURBO C COMPILATION INSTRUCTIONS
+==================================
+
+1. FILE SETUP
+   - Save travel_guide.c in a folder
+   - Example: C:\TC\PROJECTS\TravelGuide\
+
+2. USING TURBO C IDE
+   
+   Method A:
+   - Open Turbo C IDE
+   - File --> Open --> travel_guide.c
+   - Compile --> Make All (Ctrl+F9)
+   - Run --> Run (Ctrl+F10)
+   
+   Method B:
+   - Drag and drop travel_guide.c into Turbo C window
+   - Press Ctrl+F9 to compile
+   - Press Ctrl+F10 to run
+
+3. USING DOS COMMAND LINE
+   
+   - Open Command Prompt (DOS)
+   - cd C:\TC\BIN
+   - tcc travel_guide.c
+   - travel_guide.exe
+
+4. RUNNING THE EXECUTABLE
+   
+   - After compilation, travel_guide.exe is created
+   - Double-click the .exe file to run
+   - OR type travel_guide.exe in DOS
+
+5. FEATURES
+   
+   Menu Options:
+   1. Search Tourist Locations
+   2. Find Hotels
+   3. Find Hospitals
+   4. Find Police Stations
+   5. Find Restaurants
+   6. Emergency Contacts
+   7. Exit
+
+6. TROUBLESHOOTING
+   
+   Issue: Compilation error
+   Solution: Make sure travel_guide.c path is correct
+   
+   Issue: Program won't run
+   Solution: Compile again (Ctrl+F9)
+   
+   Issue: Gets() warning
+   Solution: This is normal for old C. Program still works fine.
+
+7. SAMPLE SEARCHES
+   
+   - "Bangalore" for locations
+   - "Hotel" for hotels
+   - "Apollo" for hospitals
+   - "Police" for police stations
+   - "Indian" for restaurants
+
+==================================
+Enjoy using Smart Travel Guide!
+==================================
