@@ -1,35 +1,66 @@
-# Smart Travel Guide - Single File Edition (Turbo C)
+# Smart Travel Guide
 
-A console-based travel guide application built in C for tourists exploring India/Bangalore.
+A C-based console application designed to help tourists explore popular destinations and find essential travel-related services.
 
-## Features
+## Project Overview
 
-✅ Search tourist attractions
-✅ Find hotels, hospitals, police stations
-✅ Find restaurants
-✅ Emergency contacts
-✅ **Single file - Easy to compile in Turbo C**
+Smart Travel Guide is a menu-driven application developed using the C programming language. It provides information about tourist attractions, hotels, hospitals, police stations, restaurants, and emergency contact numbers.
 
-## Quick Start
+The project demonstrates fundamental C programming concepts through a practical, real-world-inspired application.
 
-### Compilation (Turbo C)
+## Key Features
 
-**Method 1: Using Turbo C IDE**
-1. Open Turbo C
-2. File → Open → `travel_guide.c`
-3. Compile → Make (Ctrl+F9)
-4. Run → Run (Ctrl+F10)
+- **Tourist Attractions:** Search for popular tourist destinations.
+- **Hotel Information:** Find listed hotels and accommodation options.
+- **Hospital Information:** Access listed hospital information.
+- **Police Stations:** Find police station information.
+- **Restaurant Information:** Explore listed restaurants.
+- **Emergency Contacts:** View important emergency contact numbers.
+- **Menu-Driven Interface:** Navigate through different options using a simple console interface.
 
-**Method 2: Using DOS Command**
+## Technologies Used
+
+- Programming Language: C
+- Development Environment: Turbo C / Turbo C++
+- Application Type: Console-Based Application
+
+## Project Structure
+
+```text
+smart-travel-guide/
+│
+├── travel_guide.c
+├── README.md
+└── COMPILE_INSTRUCTIONS.txt
 ```
-cd C:\TC\BIN
-tcc travel_guide.c
-travel_guide.exe
-```
 
-## Menu Options
+## Installation and Execution
 
-```
+### Prerequisites
+
+- Turbo C or Turbo C++ IDE
+- Windows environment compatible with the legacy Turbo C setup
+
+### Steps to Run
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ajjumullangi/smart-travel-guide.git
+   ```
+
+2. Navigate to the downloaded project folder.
+
+3. Open `travel_guide.c` in Turbo C IDE.
+
+4. Compile the program using `Ctrl + F9`.
+
+5. Run the program using `Ctrl + F10`.
+
+For additional compilation details, refer to `COMPILE_INSTRUCTIONS.txt`.
+
+## Sample Menu Options
+
 1. Search Tourist Locations
 2. Find Hotels
 3. Find Hospitals
@@ -37,114 +68,34 @@ travel_guide.exe
 5. Find Restaurants
 6. Emergency Contacts
 7. Exit
-```
 
-## Supported Locations
+## Learning Outcomes
 
-**Bangalore:**
-- Vidhana Soudha
-- Bangalore Palace
-- Cubbon Park
-- Ulsoor Lake
-- Nandi Hills
-
-**Other Cities:**
-- Delhi (India Gate)
-- Agra (Taj Mahal)
-- Mumbai (Gateway of India)
-- Chennai (Marina Beach)
-
-## Hotels Included
-
-- Taj West End (5 star)
-- Novotel (4 star)
-- ibis (3.5 star)
-- OYO Rooms (3 star)
-- The Oberoi (5 star)
-- Hotel Asha (3.5 star)
-
-## Hospitals Included
-
-- Apollo
-- Fortis
-- Manipal
-- St Johns
-- AIIMS (Delhi)
-- Max Healthcare
-
-## Restaurants Included
-
-- Navrangi (Indian)
-- Chutney Chang (Asian)
-- Fatty Bao (Chinese)
-- Karavalli (Kerala)
-- Smoke House Deli (Global)
-- Toit (Indian)
-
-## Emergency Contacts
-
-- Police: 100
-- Ambulance: 102
-- Fire: 101
-- Traffic Police: 103
-- Women Helpline: 1091
-- Tourist Police: 1363
-
-## System Requirements
-
-- Turbo C IDE
-- Windows (DOS/95/98/XP)
-- No external dependencies
-
-## How to Use
-
-1. Run the program
-2. Select option from menu
-3. Enter search query (e.g., "Bangalore", "Hotel", "Indian")
-4. View results
-5. Press Enter and continue or exit
-
-## Sample Searches
-
-```
-- "Bangalore" for locations
-- "Hotel" for hotels
-- "Apollo" for hospitals
-- "Police" for police stations
-- "Indian" for restaurants
-```
-
-## File Information
-
-- **Filename:** travel_guide.c
-- **Lines:** ~450
-- **Size:** ~12 KB
-- **Language:** C (ANSI/Turbo C compatible)
-- **IDE:** Turbo C / Turbo C++
-
-## Troubleshooting
-
-**Issue:** Compilation error
-**Solution:** Make sure file is saved as .c extension
-
-**Issue:** "gets()" warning
-**Solution:** This is normal for Turbo C. Program works fine.
-
-**Issue:** Program won't run
-**Solution:** Check that compilation was successful (Ctrl+F9)
+- Understanding of C programming fundamentals.
+- Implementation of menu-driven applications.
+- Working with conditional statements and functions.
+- Developing basic search and information retrieval functionality.
+- Organizing source code and documenting a software project.
 
 ## Future Enhancements
 
-- [ ] Add more locations
-- [ ] Add ratings and reviews
-- [ ] Add more restaurants
-- [ ] Multi-city support
-- [ ] Search history
+- Add more tourist destinations.
+- Include location ratings and reviews.
+- Expand hotel and restaurant information.
+- Improve search functionality.
+- Develop a graphical user interface.
+- Add support for multiple cities.
 
-## License
+## Project Repository
 
-Open source - Use freely for educational purposes
+[Smart Travel Guide - GitHub](https://github.com/ajjumullangi/smart-travel-guide)
+
+## Author
+
+**Ajju Mullangi**
+
+GitHub: [@ajjumullangi](https://github.com/ajjumullangi)
 
 ---
 
-**Happy Traveling! 🌍✈️**
+*This project was developed for educational purposes. Please verify travel information and emergency contact numbers with official sources before relying on them.*
